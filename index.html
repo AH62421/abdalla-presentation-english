@@ -1,136 +1,162 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <title>My Business Profile – Abdalla Hersi</title>
-    <style>
-        html {
-            scroll-behavior: smooth;
-        }
 
+    <style>
         body {
+            font-family: Arial, sans-serif;
             margin: 0;
-            padding-top: 50px;
-            font-family: sans-serif;
+            background-color: #F2F2F2;
         }
 
         nav {
-            position: fixed;
+            background-color: white;
+            padding: 15px;
+            position: sticky;
             top: 0;
-            left: 0;
-            width: 100%;
-            background: white;
-            padding: 12px 16px;
-            z-index: 10;
-            box-sizing: border-box;
-            display: flex;
-            gap: 16px;
-            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: black;
+            margin-right: 15px;
         }
 
         section {
-            min-height: 100vh;
-            scroll-margin-top: 50px;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            align-items: center;
-            justify-items: center;
-            gap: 16px;
-            padding: 24px;
-            box-sizing: border-box;
+            padding: 30px;
+            min-height: 500px;
         }
 
         img {
-            width: 100%;
-            height: 350px;
+            width: 300px;
+            height: 250px;
             object-fit: contain;
-            display: block;
         }
     </style>
 </head>
+
 <body>
+
     <nav>
-        <a href="#intro">1. Wie ben ik?</a>
-        <a href="#journey">2. Mijn route</a>
-        <a href="#programming">3. Programmeren</a>
-        <a href="#collaboration">4. Samenwerken</a>
+        <a href="#intro">1. Who am I?</a>
+        <a href="#journey">2. My Journey</a>
+        <a href="#programming">3. Programming</a>
+        <a href="#collaboration">4. Collaboration</a>
         <a href="#html-css">5. HTML &amp; CSS</a>
-        <a href="#conclusion">6. Conclusie</a>
-        <a href="#business-profile">Business Profile</a>
+        <a href="#conclusion">6. Conclusion</a>
     </nav>
+
 
     <section id="intro">
         <div>
-            <h1>1. Introductie – Wie ben ik?</h1>
+            <h1>1. Introduction – Who am I?</h1>
             <ul>
-                <li><strong>8 weken project</strong> – teamwork en communicatie versnellen het werk</li>
-                <li><strong>Abdalla Hersi (21)</strong> – Associate Degree Software Development, Hogeschool Rotterdam</li>
-                <li><strong>Eigenschappen</strong> – zelfstandig, gemotiveerd, probleemoplossend, leergierig</li>
+                <li><strong>8-week project</strong> – teamwork and communication</li>
+                <li><strong>Abdalla Hersi (21)</strong> – Associate Degree Software Development</li>
+                <li><strong>School</strong> – Rotterdam University of Applied Sciences</li>
+                <li><strong>Personal qualities</strong> – independent, motivated, problem-solving</li>
+                <li><strong>Learning attitude</strong> – curious and eager to learn</li>
             </ul>
         </div>
+
         <img src="Linkedin Profile.png" alt="LinkedIn Profile">
     </section>
 
+
+
     <section id="journey">
         <div>
-            <h2>2. Mijn route – Waarom Software Development?</h2>
+            <h2>2. My Journey – Why Software Development?</h2>
             <ul>
-                <li><strong>Einde middelbare school</strong> – nog geen duidelijke studiekeuze</li>
-                <li><strong>Computer Science</strong> – tip van tante, maar miste motivatie en gestopt</li>
-                <li><strong>Zelf aan de slag</strong> – <em>Four in a Row</em> (front-end en back-end) → programmeren was wél leuk, verkeerde opleiding</li>
-                <li><strong>Overstap naar SWD</strong> – 8-weken teamproject sprak aan en bevalt nog steeds</li>
+                <li><strong>After high school</strong> – no clear study choice</li>
+                <li><strong>My aunt's advice</strong> – try IT</li>
+                <li><strong>Computer Science</strong> – not enough interest</li>
+                <li><strong>Learning by myself</strong> – Reaction Time project</li>
+                <li><strong>First experience</strong> – front-end and back-end</li>
+                <li><strong>New choice</strong> – discovered Software Development</li>
+                <li><strong>8-week project</strong> – teamwork and new skills</li>
             </ul>
         </div>
+
+        <img src="reaction_.png" alt="Reaction Game">
+        <img src="reaction_green.png" alt="Reaction Game Green">
+        <img src="score.png" alt="Reaction Game Score">
     </section>
+
+
 
     <section id="programming">
         <div>
-            <h2>3. Leeruitkomst 1 – Programmeren</h2>
+            <h2>3. Programming</h2>
             <ul>
-                <li><strong>Meer dan code typen</strong> – probleem snappen, oplossing bedenken, testen, verbeteren</li>
-                <li><strong>Python &amp; Pygame</strong> – <em>Yahtzee</em> met team gemaakt (5 dobbelstenen, keuzes bewaren, score halen)</li>
-                <li><strong>Logica &amp; structuur</strong> – hoe onderdelen samenwerken; wil meer front-end en back-end leren</li>
-                <li><em>Eigen voorbeeld toevoegen: ...</em></li>
+                <li><strong>Team project</strong> – Yahtzee game</li>
+                <li><strong>Programming language</strong> – Python and Pygame</li>
+                <li><strong>Functions</strong> – different parts of the game</li>
+                <li><strong>Game logic</strong> – rolling 5 dice and choosing dice</li>
+                <li><strong>Score system</strong> – calculating points</li>
+                <li><strong>Problem-solving</strong> – finding and fixing errors</li>
+                <li><strong>Testing</strong> – checking if the game works</li>
+                <li><strong>Code structure</strong> – how parts work together</li>
+                <li><strong>Result</strong> – working Yahtzee game</li>
             </ul>
         </div>
+
         <img src="Yahtzee.png" alt="Yahtzee Game">
     </section>
 
+
+
     <section id="collaboration">
         <div>
-            <h2>4. Leeruitkomst 4 – Samenwerken &amp; Communiceren</h2>
+            <h2>4. Collaboration &amp; Communication</h2>
             <ul>
-                <li><strong>Niet alleen</strong> – schakelen met team, opdrachtgevers en stakeholders</li>
-                <li><strong>Van solo naar team</strong> – ideeën delen, taken verdelen, leren van elkaar (<em>Yahtzee</em>)</li>
-                <li><strong>Leermoment</strong> – dubbel werk doordat teamleden ongemerkt aan hetzelfde stuk code werkten</li>
-                <li><strong>Kernpunten</strong> – duidelijke taakverdeling, luisteren, feedback geven, kwaliteit bewaken</li>
-                <li><em>Eigen voorbeeld toevoegen: ...</em></li>
+                <li><strong>Teamwork</strong> – developing Yahtzee together</li>
+                <li><strong>Task division</strong> – dividing programming tasks</li>
+                <li><strong>Communication</strong> – discussing ideas and progress</li>
+                <li><strong>Listening</strong> – open to ideas from others</li>
+                <li><strong>Feedback</strong> – sharing opinions and improvements</li>
+                <li><strong>Problem</strong> – two people working on the same code</li>
+                <li><strong>Impact</strong> – duplicate work and lost time</li>
+                <li><strong>Solution</strong> – clear agreements and better communication</li>
+                <li><strong>What I learned</strong> – teamwork improves the final result</li>
             </ul>
         </div>
     </section>
+
+
 
     <section id="html-css">
         <div>
             <h2>5. HTML &amp; CSS</h2>
             <ul>
-                <li><strong>2 weken geleerd</strong> – samen met het team HTML en CSS opgepakt</li>
-                <li><strong>Direct toegepast</strong> – deze presentatiepagina zelf gebouwd</li>
+                <li><strong>2 weeks</strong> – learning HTML and CSS</li>
+                <li><strong>HTML</strong> – website structure</li>
+                <li><strong>CSS</strong> – colours, layout and design</li>
+                <li><strong>Practice</strong> – learning by doing</li>
+                <li><strong>My presentation</strong> – building my own website</li>
+                <li><strong>Result</strong> – this presentation page</li>
             </ul>
         </div>
-        <img src="reaction_.png" alt="Reaction Game">
-        <img src="reaction_green.png" alt="Reaction Game Green">
-        <img src="score.png" alt="Score">
     </section>
+
+
 
     <section id="conclusion">
         <div>
-            <h2>6. Conclusie – Mijn ontwikkeling</h2>
+            <h2>6. Conclusion – My Development</h2>
             <ul>
-                <li><strong>Krachten</strong> – zelfstandig werken en samenwerken</li>
-                <li><strong>Groeiplannen</strong> – planning, presenteren en programmeerkennis</li>
-                <li><strong>Doel</strong> – software developer worden met nuttige oplossingen in een professioneel team; bedankt voor het luisteren</li>
+                <li><strong>Programming</strong> – coding, testing and problem-solving</li>
+                <li><strong>Collaboration</strong> – teamwork and communication</li>
+                <li><strong>My strengths</strong> – working alone and with others</li>
+                <li><strong>Things to improve</strong> – planning, presenting and programming</li>
+                <li><strong>My goal</strong> – become a software developer</li>
+                <li><strong>Future</strong> – keep learning and improving</li>
+                <li><strong>Thank you</strong> – for listening</li>
             </ul>
         </div>
+    </section>
 
 </body>
 </html>
